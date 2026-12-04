@@ -1,0 +1,23 @@
+SAMPLE SYLLABUS: INTRODUCTORY STATISTICS (STAT101)
+Illustrative only. Replace with your own syllabus when running the lab.
+
+LEVEL AND LOAD
+Year 2 undergraduate. 3 contact hours per week over a 14-week semester.
+
+COURSE OUTCOMES
+CO1: Describe and summarise data using appropriate measures and charts.
+CO2: Apply probability distributions to model and solve problems.
+CO3: Carry out and justify basic inference procedures.
+CO4: Interpret relationships in data and communicate findings.
+
+UNITS AND TOPICS
+Unit 1: Describing data. Types of data; mean, median, mode; variance and standard deviation; charts and visual summaries.
+Unit 2: Probability and distributions. Probability rules; random variables and expectation; the normal distribution and z-scores; sampling distributions.
+Unit 3: Inference. Confidence intervals; one-sample hypothesis tests; two-sample tests; interpreting p-values.
+Unit 4: Relationships. Correlation; simple linear regression; communicating statistical findings.
+
+ASSESSMENT
+Quiz 1 (10%), Midterm exam (25%), Inference assignment (15%), Data case report (20%), Final exam (30%).
+
+TEXTS
+Use any standard introductory statistics textbook available in your library.
